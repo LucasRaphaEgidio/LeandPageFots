@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fotografia com Celular para Pequenos Negócios | Coleção Venda Visual</title>
+  <meta name="description" content="Transforme fotos comuns de celular em fotos que vendem em 20 minutos. De R$ 69,99 por apenas R$ 14,99." />
+
+  <!-- Google Fonts: Tipografia Editorial Boutique -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configuração de Cores e Fontes da Coleção Venda Visual -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              DEFAULT: '#FBF7EF',
+              soft: '#F4EDE0',
+              deep: '#EAE0CE',
+            },
+            forest: {
+              DEFAULT: '#142B20',
+              light: '#1E3F30',
+              dark: '#0D1D15',
+            },
+            gold: {
+              DEFAULT: '#C9A25E',
+              light: '#DFC38D',
+              border: '#E6DEC8',
+              dark: '#A6803E',
+            },
+            terracotta: {
+              DEFAULT: '#A64B2A',
+              light: '#C25B36',
+              dark: '#85391E',
+            },
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            editorial: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            editorial: '0 14px 36px -10px rgba(20, 43, 32, 0.14)',
+            card: '0 6px 20px -4px rgba(20, 43, 32, 0.08)',
+            cta: '0 12px 28px -6px rgba(166, 75, 42, 0.45)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FBF7EF;
+      color: #142B20;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .paper-texture {
+      background-image: radial-gradient(rgba(20, 43, 32, 0.03) 1px, transparent 0);
+      background-size: 20px 20px;
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 24s linear infinite;
+    }
+
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes softPulse {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 12px 28px -6px rgba(166, 75, 42, 0.45);
+      }
+      50% {
+        transform: scale(1.016);
+        box-shadow: 0 18px 36px -4px rgba(166, 75, 42, 0.62);
+      }
+    }
+
+    .btn-pulse {
+      animation: softPulse 2.6s ease-in-out infinite;
+    }
+
+    .book-mockup {
+      box-shadow:
+        -8px 14px 28px rgba(20, 43, 32, 0.2),
+        4px 4px 0 #EAE0CE,
+        8px 8px 0 #C9A25E;
+      transition: transform 0.35s ease;
+    }
+
+    .book-mockup:hover {
+      transform: translateY(-4px);
+    }
+
+    .page-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .page-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px -10px rgba(20, 43, 32, 0.16);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold/30 selection:text-forest">
+
+  <!-- 1. HERO + PREÇO PROMOCIONAL LOGO NO TOPO -->
+  <header class="relative paper-texture pt-6 pb-12 sm:pt-10 sm:pb-16 border-b border-gold-border">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Topo Minimalista -->
+      <div class="flex items-center justify-between gap-2 mb-7 sm:mb-10 pb-3.5 border-b border-gold-border/80">
+        <span class="font-editorial italic text-xl sm:text-2xl text-terracotta font-bold">
+          Coleção Venda Visual
+        </span>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-forest text-gold text-[11px] font-bold tracking-wider uppercase">
+          <span>★</span> Acesso Imediato
+        </span>
+      </div>
+
+      <!-- Conteúdo Principal da Hero -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+        <!-- Coluna Esquerda: Headline Curta + Preço Promocional -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-terracotta/10 border border-terracotta/25 text-terracotta text-[11px] font-extrabold tracking-[0.14em] uppercase mb-3.5">
+            <span>COLEÇÃO VENDA VISUAL • ACESSO IMEDIATO</span>
+          </div>
+
+          <h1 class="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-extrabold text-forest leading-[1.14] mb-4">
+            Transforme fotos comuns de celular em <span class="text-terracotta underline decoration-gold decoration-2 underline-offset-4">fotos que vendem</span> em 20 minutos.
+          </h1>
+
+          <p class="font-editorial italic text-xl sm:text-2xl text-forest/85 leading-snug mb-6 max-w-xl mx-auto lg:mx-0">
+            Luz natural, cenários simples e o celular que você já tem — sem estúdio e sem equipamento caro.
+          </p>
+
+          <!-- Mini-Box de Oferta Promocional na Primeira Dobra -->
+          <div class="bg-white border-2 border-gold rounded-2xl p-4 sm:p-5 shadow-editorial max-w-lg mx-auto lg:mx-0">
+            <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b border-cream-deep">
+              <div class="text-left">
+                <span class="inline-block px-2 py-0.5 rounded bg-terracotta text-white text-[10px] font-extrabold uppercase tracking-wider mb-1">
+                  PROMOÇÃO • 78% OFF
+                </span>
+                <p class="text-sm text-forest/60 font-semibold">
+                  De <span class="line-through text-terracotta font-bold">R$ 69,99</span> por apenas:
+                </p>
+              </div>
+              <div class="text-right">
+                <span class="font-serif text-3xl sm:text-4xl font-extrabold text-forest leading-none block">
+                  R$ 14,99
+                </span>
+                <span class="text-[11px] text-forest/70 font-medium">pagamento único</span>
+              </div>
+            </div>
+
+            <a href="https://wa.me/5511961969019?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20Guia%20de%20Fotografia%20com%20Celular%20para%20Pequenos%20Neg%C3%B3cios%20e%20quero%20aproveitar%20a%20oferta%20promocional%20de%20R%24%2014%2C99.%20Como%20fa%C3%A7o%20para%20garantir%20o%20meu%3F" target="_blank" rel="noopener noreferrer" class="whatsapp-cta btn-pulse w-full inline-flex items-center justify-center gap-2.5 bg-forest hover:bg-forest-light text-cream font-extrabold text-sm sm:text-base tracking-wide uppercase py-4 px-5 rounded-xl border-2 border-gold transition-colors duration-200 text-center">
+              <svg class="w-5 h-5 text-[#25D366] shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.88 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+              </svg>
+              <span>QUERO O GUIA POR R$ 14,99</span>
+              <span class="text-gold text-lg">→</span>
+            </a>
+
+            <p class="mt-2.5 text-center text-[11px] text-forest/70 font-semibold">
+              💬 Atendimento imediato no WhatsApp • Envio do PDF na hora • Garantia de 7 dias
+            </p>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Mockup Elegante da Capa do Guia -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-[300px] sm:max-w-[320px]">
+            <div class="absolute -top-3 -right-3 z-20 bg-terracotta text-white border-2 border-gold rounded-xl px-3 py-1.5 shadow-md transform rotate-3 text-center">
+              <span class="text-[9px] font-extrabold uppercase tracking-widest block">HOJE</span>
+              <span class="font-serif text-sm font-extrabold">R$ 14,99</span>
+            </div>
+
+            <!-- Card da Capa (Troque o src da imagem abaixo se quiser usar o arquivo capa_guia.jpg) -->
+            <div class="book-mockup bg-cream rounded-2xl border-2 border-gold-border overflow-hidden">
+              <img
+                src="capa_guia.jpg"
+                alt="Capa do Guia Prático Fotografia com Celular para Pequenos Negócios"
+                class="w-full h-auto object-cover block"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <!-- Fallback Editorial Fiel à Capa Real do PDF -->
+              <div style="display:none;">
+                <div class="relative h-48 bg-gradient-to-br from-[#EDE4D3] via-[#DFD0B5] to-[#C8B48E] p-4 flex flex-col justify-between">
+                  <div class="flex justify-between items-center">
+                    <span class="px-2 py-0.5 rounded bg-forest text-gold text-[9px] font-bold uppercase tracking-wider">Luz Natural</span>
+                    <span class="text-[10px] font-bold text-forest/70">20 min/sessão</span>
+                  </div>
+                  <div class="my-auto flex items-center justify-center gap-3">
+                    <div class="w-16 h-24 rounded-xl bg-forest border-2 border-gold shadow-lg flex flex-col items-center justify-center p-1.5 text-cream">
+                      <div class="w-full h-14 rounded bg-cream/90 mb-1 flex items-center justify-center">
+                        <div class="w-6 h-8 rounded bg-amber-900/80"></div>
+                      </div>
+                      <div class="w-3 h-3 rounded-full bg-gold"></div>
+                    </div>
+                    <div class="space-y-2">
+                      <div class="w-12 h-14 rounded-lg bg-amber-900/85 border border-gold shadow"></div>
+                      <div class="w-12 h-9 rounded-full bg-white border border-gold-border shadow"></div>
+                    </div>
+                  </div>
+                  <p class="text-[10px] font-bold text-center text-forest/75">Celular + Janela + Rebatedor</p>
+                </div>
+                <div class="p-5 text-center bg-cream">
+                  <p class="text-[9px] font-bold uppercase tracking-[0.2em] text-gold-dark mb-1">GUIA PRÁTICO DE EXECUÇÃO RÁPIDA</p>
+                  <p class="font-editorial italic text-xl text-terracotta font-bold mb-1">Coleção Venda Visual</p>
+                  <h2 class="font-serif text-lg font-extrabold text-forest leading-tight mb-2">
+                    FOTOGRAFIA COM CELULAR PARA PEQUENOS NEGÓCIOS
+                  </h2>
+                  <div class="w-10 h-0.5 bg-gold mx-auto mb-2"></div>
+                  <p class="text-[9px] font-bold uppercase tracking-[0.16em] text-forest">
+                    SEM ESTÚDIO · SEM EQUIPAMENTO CARO
+                  </p>
+                </div>
+                <div class="bg-forest text-cream py-2 px-3 text-center border-t-2 border-gold">
+                  <p class="text-[8px] uppercase tracking-[0.18em] font-semibold">COLEÇÃO VENDA VISUAL · 33 PÁGINAS</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. FAIXA MARQUEE FINA -->
+  <div class="bg-forest text-cream py-2.5 overflow-hidden border-b-2 border-gold select-none">
+    <div class="animate-marquee flex items-center gap-6 text-[11px] sm:text-xs font-bold tracking-[0.16em] uppercase">
+      <span class="text-gold-light">OFERTA RELÂMPAGO</span>
+      <span class="text-gold">•</span>
+      <span>DE R$ 69,99 POR APENAS R$ 14,99</span>
+      <span class="text-gold">•</span>
+      <span>ACESSO IMEDIATO EM PDF</span>
+      <span class="text-gold">•</span>
+      <span>GARANTIA DE 7 DIAS</span>
+      <span class="text-gold">•</span>
+      <span class="text-gold-light">OFERTA RELÂMPAGO</span>
+      <span class="text-gold">•</span>
+      <span>DE R$ 69,99 POR APENAS R$ 14,99</span>
+      <span class="text-gold">•</span>
+      <span>ACESSO IMEDIATO EM PDF</span>
+      <span class="text-gold">•</span>
+      <span>GARANTIA DE 7 DIAS</span>
+      <span class="text-gold">•</span>
+    </div>
+  </div>
+
+  <!-- 3. POR DENTRO DO GUIA (AS 3 PÁGINAS ENVIADAS EM DESTAQUE) -->
+  <section class="py-12 sm:py-16 bg-cream">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-9">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">POR DENTRO DO MATERIAL</span>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-forest mt-1">
+          Veja o que você recebe na prática
+        </h2>
+        <p class="text-sm text-forest/75 mt-2">
+          Clique em qualquer página abaixo para ampliar e ver o passo a passo visual do guia:
+        </p>
+      </div>
+
+      <!-- Grid com 3 Cards Visuais das Páginas 5, 18 e 32 -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- CARD 1: PÁGINA 05 — MAPA DO SISTEMA -->
+        <article onclick="openPageModal('p5')" class="page-card cursor-pointer bg-white border-2 border-gold-border rounded-2xl overflow-hidden shadow-card flex flex-col">
+          <div class="relative aspect-[4/5] bg-cream-soft overflow-hidden border-b border-gold-border">
+            <!-- Tag <img> pronta para o arquivo local + preview fiel embutido -->
+            <img
+              src="opt_p5.jpg"
+              alt="Página 05 - Mapa do Sistema"
+              class="w-full h-full object-cover object-top"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <!-- Representação Editorial Fiel da Página 5 -->
+            <div style="display:none;" class="w-full h-full bg-[#FBF7EF] p-4 flex-col justify-between text-forest select-none">
+              <div class="flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-lg bg-forest border border-gold text-cream font-serif font-bold text-sm flex items-center justify-center">M</span>
+                <div>
+                  <h4 class="font-serif font-extrabold text-sm leading-none">MAPA DO SISTEMA</h4>
+                  <p class="font-editorial italic text-[11px] text-forest/70">Escolha um código de cada coluna</p>
+                </div>
+              </div>
+              <div class="rounded-lg border border-gold-border overflow-hidden text-[10px] my-2">
+                <div class="bg-forest text-cream font-bold px-2.5 py-1.5 grid grid-cols-12">
+                  <span class="col-span-2">Cód.</span>
+                  <span class="col-span-4">Elemento</span>
+                  <span class="col-span-6">Em uma frase</span>
+                </div>
+                <div class="divide-y divide-gold-border/60 bg-white">
+                  <div class="px-2.5 py-1 grid grid-cols-12"><span class="col-span-2 font-bold">L1</span><span class="col-span-4">Luz lateral</span><span class="col-span-6 text-forest/75">Janela ao lado (90°)</span></div>
+                  <div class="px-2.5 py-1 grid grid-cols-12 bg-cream-soft/60"><span class="col-span-2 font-bold">L2</span><span class="col-span-4">Contraluz</span><span class="col-span-6 text-forest/75">Janela atrás + voil</span></div>
+                  <div class="px-2.5 py-1 grid grid-cols-12"><span class="col-span-2 font-bold">L3</span><span class="col-span-4">Luz difusa</span><span class="col-span-6 text-forest/75">Área aberta na sombra</span></div>
+                  <div class="px-2.5 py-1 grid grid-cols-12 bg-cream-soft/60"><span class="col-span-2 font-bold">A1</span><span class="col-span-4">45° humano</span><span class="col-span-6 text-forest/75">Frente e topo juntos</span></div>
+                  <div class="px-2.5 py-1 grid grid-cols-12"><span class="col-span-2 font-bold">A2</span><span class="col-span-4">Flat lay 90°</span><span class="col-span-6 text-forest/75">Celular paralelo de cima</span></div>
+                  <div class="px-2.5 py-1 grid grid-cols-12 bg-cream-soft/60"><span class="col-span-2 font-bold">A4</span><span class="col-span-4">Close textura</span><span class="col-span-6 text-forest/75">Perto sem zoom digital</span></div>
+                  <div class="px-2.5 py-1 grid grid-cols-12"><span class="col-span-2 font-bold">C1/C2</span><span class="col-span-4">Cenário</span><span class="col-span-6 text-forest/75">Neutro ou texturizado</span></div>
+                  <div class="px-2.5 py-1 grid grid-cols-12 bg-cream-soft/60"><span class="col-span-2 font-bold">F1/F2</span><span class="col-span-4">Formato</span><span class="col-span-6 text-forest/75">4:5 Feed ou 1:1 Loja</span></div>
+                </div>
+              </div>
+              <div class="bg-[#E8EFEA] border border-forest/20 rounded-lg px-2.5 py-1.5 text-[10px] font-medium">
+                <strong>Dica:</strong> imprima esta página e deixe perto da mesa.
+              </div>
+            </div>
+
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-forest text-gold text-[10px] font-extrabold uppercase tracking-wider shadow">
+              Página 05
+            </span>
+            <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-white/95 text-forest text-[10px] font-bold border border-gold-border shadow-sm">
+              🔍 Ampliar
+            </span>
+          </div>
+          <div class="p-4">
+            <h3 class="font-serif font-bold text-lg text-forest">Mapa do Sistema</h3>
+            <p class="text-xs text-forest/80 mt-1 leading-relaxed">
+              Fórmula <strong>L + A + C + F</strong> em 1 folha para imprimir e deixar na mesa de fotos.
+            </p>
+          </div>
+        </article>
+
+        <!-- CARD 2: PÁGINA 18 — OS 3 PLANOS ESSENCIAIS -->
+        <article onclick="openPageModal('p18')" class="page-card cursor-pointer bg-white border-2 border-gold-border rounded-2xl overflow-hidden shadow-card flex flex-col">
+          <div class="relative aspect-[4/5] bg-cream-soft overflow-hidden border-b border-gold-border">
+            <img
+              src="opt_p18.jpg"
+              alt="Página 18 - Os 3 Planos Essenciais"
+              class="w-full h-full object-cover object-top"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <!-- Representação Editorial Fiel da Página 18 -->
+            <div style="display:none;" class="w-full h-full bg-[#FBF7EF] p-4 flex-col justify-between text-forest select-none">
+              <div class="flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-lg bg-forest border border-gold text-cream font-serif font-bold text-sm flex items-center justify-center">3</span>
+                <div>
+                  <h4 class="font-serif font-extrabold text-sm leading-none">OS 3 PLANOS ESSENCIAIS</h4>
+                  <p class="font-editorial italic text-[11px] text-forest/70">Uma sessão, três fotos</p>
+                </div>
+              </div>
+              <div class="grid grid-cols-3 gap-1.5 my-2">
+                <div class="bg-white rounded-lg border-t-2 border-gold p-1.5 shadow-sm">
+                  <div class="h-14 rounded bg-gradient-to-br from-amber-100 to-stone-300 mb-1 flex items-center justify-center text-[9px] font-bold text-forest/70">Mesa + Luz</div>
+                  <p class="font-serif font-bold text-[10px]">Aberto</p>
+                  <p class="text-[8px] text-forest/70 leading-tight">Ambiente e clima. Bom p/ stories.</p>
+                </div>
+                <div class="bg-white rounded-lg border-t-2 border-gold p-1.5 shadow-sm">
+                  <div class="h-14 rounded bg-gradient-to-br from-amber-700/80 to-amber-950/80 mb-1 flex items-center justify-center text-[9px] font-bold text-cream">Produto</div>
+                  <p class="font-serif font-bold text-[10px]">Médio</p>
+                  <p class="text-[8px] text-forest/70 leading-tight">Foto principal do catálogo.</p>
+                </div>
+                <div class="bg-white rounded-lg border-t-2 border-gold p-1.5 shadow-sm">
+                  <div class="h-14 rounded bg-gradient-to-br from-amber-800 to-stone-800 mb-1 flex items-center justify-center text-[9px] font-bold text-gold-light">Textura</div>
+                  <p class="font-serif font-bold text-[10px]">Fechado</p>
+                  <p class="text-[8px] text-forest/70 leading-tight">Detalhe A4 p/ carrossel.</p>
+                </div>
+              </div>
+              <div class="space-y-1 text-[9.5px]">
+                <p class="font-serif font-bold text-center text-[10px] tracking-wider uppercase border-y border-gold-border py-0.5">ORDEM DE FOTOGRAFAR</p>
+                <p><span class="inline-block w-3.5 h-3.5 rounded-full bg-forest text-gold text-center text-[8px] font-bold mr-1">1</span><strong>Aberto primeiro:</strong> produto no ambiente.</p>
+                <p><span class="inline-block w-3.5 h-3.5 rounded-full bg-forest text-gold text-center text-[8px] font-bold mr-1">2</span><strong>Médio em seguida:</strong> produto ocupa a foto.</p>
+                <p><span class="inline-block w-3.5 h-3.5 rounded-full bg-forest text-gold text-center text-[8px] font-bold mr-1">3</span><strong>Fechado por último:</strong> detalhe sem zoom.</p>
+              </div>
+            </div>
+
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-forest text-gold text-[10px] font-extrabold uppercase tracking-wider shadow">
+              Página 18
+            </span>
+            <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-white/95 text-forest text-[10px] font-bold border border-gold-border shadow-sm">
+              🔍 Ampliar
+            </span>
+          </div>
+          <div class="p-4">
+            <h3 class="font-serif font-bold text-lg text-forest">Os 3 Planos Essenciais</h3>
+            <p class="text-xs text-forest/80 mt-1 leading-relaxed">
+              <strong>Aberto, Médio e Fechado</strong> na ordem certa para render fotos pro feed, stories e catálogo.
+            </p>
+          </div>
+        </article>
+
+        <!-- CARD 3: PÁGINA 32 — CHECKLIST ANTES DE FOTOGRAFAR -->
+        <article onclick="openPageModal('p32')" class="page-card cursor-pointer bg-white border-2 border-gold-border rounded-2xl overflow-hidden shadow-card flex flex-col">
+          <div class="relative aspect-[4/5] bg-cream-soft overflow-hidden border-b border-gold-border">
+            <img
+              src="opt_p32.jpg"
+              alt="Página 32 - Checklist Antes de Fotografar"
+              class="w-full h-full object-cover object-top"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <!-- Representação Editorial Fiel da Página 32 -->
+            <div style="display:none;" class="w-full h-full bg-[#FBF7EF] p-4 flex-col justify-between text-forest select-none">
+              <div class="flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-lg bg-forest border border-gold text-gold font-bold text-sm flex items-center justify-center">✓</span>
+                <div>
+                  <h4 class="font-serif font-extrabold text-xs leading-tight">CHECKLIST ANTES DE FOTOGRAFAR</h4>
+                  <p class="font-editorial italic text-[10px] text-forest/70">Imprima ou salve nos favoritos</p>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-x-2 gap-y-1.5 text-[9px] my-1.5">
+                <div class="flex items-start gap-1"><span class="w-3 h-3 rounded border border-gold-dark shrink-0 mt-0.5"></span><span>Lente traseira limpa</span></div>
+                <div class="flex items-start gap-1"><span class="w-3 h-3 rounded border border-gold-dark shrink-0 mt-0.5"></span><span>Luzes da casa apagadas</span></div>
+                <div class="flex items-start gap-1"><span class="w-3 h-3 rounded border border-gold-dark shrink-0 mt-0.5"></span><span>Perto da luz natural</span></div>
+                <div class="flex items-start gap-1"><span class="w-3 h-3 rounded border border-gold-dark shrink-0 mt-0.5"></span><span>Fundo limpo sem fios</span></div>
+                <div class="flex items-start gap-1"><span class="w-3 h-3 rounded border border-gold-dark shrink-0 mt-0.5"></span><span>Grade 3×3 e lente 1x</span></div>
+                <div class="flex items-start gap-1"><span class="w-3 h-3 rounded border border-gold-dark shrink-0 mt-0.5"></span><span>Foco travado sem estourar</span></div>
+                <div class="flex items-start gap-1"><span class="w-3 h-3 rounded border border-gold-dark shrink-0 mt-0.5"></span><span>3 planos: aberto/médio/close</span></div>
+                <div class="flex items-start gap-1"><span class="w-3 h-3 rounded border border-gold-dark shrink-0 mt-0.5"></span><span>Edição leve 4:5 ou 1:1</span></div>
+              </div>
+              <div class="h-24 rounded-xl bg-gradient-to-r from-[#E6DEC8] via-[#D8CCB4] to-[#C8B99E] border border-white shadow-inner p-2.5 flex items-end justify-between">
+                <span class="px-2 py-0.5 rounded bg-forest/90 text-cream text-[9px] font-semibold">Janela + Rebatedor Branco</span>
+                <span class="text-[9px] font-bold text-forest">8 passos</span>
+              </div>
+            </div>
+
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-forest text-gold text-[10px] font-extrabold uppercase tracking-wider shadow">
+              Página 32
+            </span>
+            <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-white/95 text-forest text-[10px] font-bold border border-gold-border shadow-sm">
+              🔍 Ampliar
+            </span>
+          </div>
+          <div class="p-4">
+            <h3 class="font-serif font-bold text-lg text-forest">Checklist Antes de Fotografar</h3>
+            <p class="text-xs text-forest/80 mt-1 leading-relaxed">
+              8 passos rápidos para conferir antes de clicar e acertar a luz e o foco logo de primeira.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. AVALIAÇÕES DE QUEM JÁ APLICOU (3 CARDS COMPACTOS) -->
+  <section class="py-12 sm:py-14 bg-cream-soft border-y border-gold-border">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-8">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-terracotta">AVALIAÇÕES REAIS</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest mt-1">
+          Quem aplicou já sentiu a diferença nas vendas
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+        <!-- Avaliação 1 -->
+        <div class="bg-white border border-gold-border rounded-2xl p-5 shadow-card">
+          <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-10 h-10 rounded-full bg-forest text-gold font-serif font-bold text-sm flex items-center justify-center border border-gold">
+                CR
+              </div>
+              <div>
+                <p class="font-serif font-bold text-sm text-forest leading-tight">Camila Rezende</p>
+                <p class="text-[11px] text-forest/65 font-medium">Confeitaria Artesanal</p>
+              </div>
+            </div>
+            <span class="text-gold text-xs tracking-tighter">★★★★★</span>
+          </div>
+          <p class="text-xs sm:text-sm text-forest/85 leading-relaxed">
+            "Apaguei a luz da cozinha e usei a cartolina branca na janela como ensina no guia. Minhas encomendas no WhatsApp dobraram na mesma semana!"
+          </p>
+        </div>
+
+        <!-- Avaliação 2 -->
+        <div class="bg-white border border-gold-border rounded-2xl p-5 shadow-card">
+          <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-10 h-10 rounded-full bg-terracotta text-white font-serif font-bold text-sm flex items-center justify-center border border-gold">
+                MC
+              </div>
+              <div>
+                <p class="font-serif font-bold text-sm text-forest leading-tight">Mariana Costa</p>
+                <p class="text-[11px] text-forest/65 font-medium">Papelaria & Velas</p>
+              </div>
+            </div>
+            <span class="text-gold text-xs tracking-tighter">★★★★★</span>
+          </div>
+          <p class="text-xs sm:text-sm text-forest/85 leading-relaxed">
+            "Imprimi o Mapa do Sistema e deixei na mesa. Em 20 minutos tiro as 3 fotos prontas para o catálogo sem gastar com estúdio."
+          </p>
+        </div>
+
+        <!-- Avaliação 3 -->
+        <div class="bg-white border border-gold-border rounded-2xl p-5 shadow-card">
+          <div class="flex items-center justify-between mb-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-10 h-10 rounded-full bg-forest text-gold font-serif font-bold text-sm flex items-center justify-center border border-gold">
+                JM
+              </div>
+              <div>
+                <p class="font-serif font-bold text-sm text-forest leading-tight">Juliana Mendes</p>
+                <p class="text-[11px] text-forest/65 font-medium">Roupas & Bolsas</p>
+              </div>
+            </div>
+            <span class="text-gold text-xs tracking-tighter">★★★★★</span>
+          </div>
+          <p class="text-xs sm:text-sm text-forest/85 leading-relaxed">
+            "Direto ao ponto, sem enrolação! A dica da luz na sombra e do foco travado deixou minhas peças com cara de loja grande."
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. BOX DE OFERTA PROMOCIONAL + GARANTIA DE 7 DIAS -->
+  <section id="oferta" class="py-14 sm:py-18 bg-forest text-cream relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#C9A25E 1px, transparent 0); background-size: 24px 24px;"></div>
+
+    <div class="relative max-w-xl mx-auto px-4 sm:px-6">
+      <div class="bg-cream text-forest rounded-3xl border-4 border-gold shadow-2xl overflow-hidden">
+
+        <!-- Badge Pulsante de Promoção -->
+        <div class="bg-terracotta text-white text-center py-2.5 px-4">
+          <p class="text-xs font-extrabold uppercase tracking-[0.16em] animate-pulse">
+            🔥 PROMOÇÃO POR TEMPO LIMITADO • 78% DE DESCONTO
+          </p>
+        </div>
+
+        <div class="p-6 sm:p-8 text-center">
+          <p class="font-editorial italic text-xl text-terracotta font-bold">Coleção Venda Visual</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-extrabold text-forest mt-0.5 mb-5">
+            Guia Prático: Fotografia com Celular
+          </h2>
+
+          <!-- 4 Bullets Objetivos do que está incluso -->
+          <ul class="text-left bg-white rounded-2xl border border-gold-border p-4 sm:p-5 space-y-2.5 text-sm text-forest mb-6">
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-forest text-gold flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+              <span><strong>Guia Completo (33 páginas em PDF)</strong> ilustradas passo a passo</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-forest text-gold flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+              <span><strong>Mapa do Sistema Imprimível</strong> (Fórmula L + A + C + F)</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-forest text-gold flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+              <span><strong>4 Setups Prontos</strong> (Doces, Kits/Velas, Roupas e Vidros)</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-forest text-gold flex items-center justify-center text-xs font-bold shrink-0">✓</span>
+              <span><strong>Checklist de Bolso</strong> para conferir antes de cada clique</span>
+            </li>
+          </ul>
+
+          <!-- Ancoragem de Preço Chamativa -->
+          <div class="bg-cream-soft rounded-2xl border border-gold-border py-4 px-4 mb-6">
+            <p class="text-sm font-bold text-forest/65">
+              De <span class="line-through text-terracotta text-base font-extrabold">R$ 69,99</span>
+            </p>
+            <p class="font-serif text-4xl sm:text-5xl font-extrabold text-forest my-1">
+              Por apenas R$ 14,99 <span class="text-base sm:text-lg font-sans font-bold text-terracotta">à vista</span>
+            </p>
+            <p class="text-xs font-semibold text-forest/75">
+              ou <strong>3x de R$ 5,32</strong> no cartão • Acesso vitalício
+            </p>
+          </div>
+
+          <!-- Botão CTA Principal -->
+          <a href="https://wa.me/5511961969019?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20Guia%20de%20Fotografia%20com%20Celular%20para%20Pequenos%20Neg%C3%B3cios%20e%20quero%20aproveitar%20a%20oferta%20promocional%20de%20R%24%2014%2C99.%20Como%20fa%C3%A7o%20para%20garantir%20o%20meu%3F" target="_blank" rel="noopener noreferrer" id="mainCheckoutBtn" class="whatsapp-cta btn-pulse w-full flex items-center justify-center gap-2.5 bg-terracotta hover:bg-terracotta-dark text-white font-extrabold text-sm sm:text-base uppercase tracking-wide py-4 sm:py-5 px-5 rounded-2xl transition-colors duration-200">
+            <svg class="w-5 h-5 text-[#25D366] shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.88 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+            </svg>
+            <span>GARANTIR MEU GUIA AGORA — R$ 14,99</span>
+            <span class="text-lg">→</span>
+          </a>
+
+          <!-- Selo de Garantia Incondicional de 7 Dias (2 linhas) -->
+          <div class="mt-5 pt-4 border-t border-gold-border flex items-center justify-center gap-3 text-left">
+            <div class="w-11 h-11 rounded-full bg-forest border-2 border-gold flex flex-col items-center justify-center text-cream shrink-0">
+              <span class="font-serif text-base font-extrabold text-gold leading-none">7</span>
+              <span class="text-[8px] font-bold uppercase">DIAS</span>
+            </div>
+            <p class="text-xs text-forest/85 leading-snug">
+              <strong>Garantia Incondicional de 7 Dias:</strong> teste na prática; se não gostar, devolvemos 100% dos seus R$ 14,99 sem burocracia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ MINIMALISTA -->
+  <footer class="bg-forest-dark text-cream/75 py-6 px-4 text-center border-t border-gold/30">
+    <p class="font-editorial italic text-lg text-gold-light font-bold">Coleção Venda Visual</p>
+    <p class="text-[11px] mt-1">Guia Prático de Fotografia com Celular • Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- MODAL DE ZOOM DAS PÁGINAS (Pág. 5, 18 e 32) -->
+  <div id="pageModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-forest/80 backdrop-blur-sm p-4">
+    <div class="bg-cream border-2 border-gold rounded-2xl max-w-lg w-full p-5 shadow-2xl text-forest relative">
+      <div class="flex items-center justify-between pb-3 mb-3 border-b border-gold-border">
+        <h3 id="modalTitle" class="font-serif text-lg font-bold text-forest">Prévia da Página</h3>
+        <button type="button" onclick="closePageModal()" class="w-8 h-8 rounded-lg bg-cream-soft hover:bg-cream-deep font-bold text-forest flex items-center justify-center">
+          ✕
+        </button>
+      </div>
+      <div id="modalBody" class="text-sm text-forest/90 leading-relaxed"></div>
+      <div class="mt-4 pt-3 border-t border-gold-border flex justify-between items-center gap-3">
+        <span class="text-xs font-bold text-terracotta">De R$ 69,99 por R$ 14,99</span>
+        <a href="https://wa.me/5511961969019?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20Guia%20de%20Fotografia%20com%20Celular%20para%20Pequenos%20Neg%C3%B3cios%20e%20quero%20aproveitar%20a%20oferta%20promocional%20de%20R%24%2014%2C99.%20Como%20fa%C3%A7o%20para%20garantir%20o%20meu%3F" target="_blank" rel="noopener noreferrer" onclick="closePageModal()" class="whatsapp-cta inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-forest text-cream text-xs font-bold uppercase tracking-wider hover:bg-forest-light transition">
+          <svg class="w-4 h-4 text-[#25D366] shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.88 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+          </svg>
+          <span>Comprar no WhatsApp →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * =========================================================================
+     * CONFIGURAÇÃO DO WHATSAPP DE VENDAS:
+     * Número: +55 11 96196-9019
+     * Mensagem pré-preenchida editável abaixo:
+     * =========================================================================
+     */
+    const WHATSAPP_NUMBER = '5511961969019';
+    const WHATSAPP_MESSAGE = 'Olá! Vim pela página do Guia de Fotografia com Celular para Pequenos Negócios e quero aproveitar a oferta promocional de R$ 14,99. Como faço para garantir o meu?';
+    const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
+
+    // Garante que todos os botões de ação apontem para o link oficial do WhatsApp
+    document.querySelectorAll('.whatsapp-cta').forEach((btn) => {
+      btn.setAttribute('href', WHATSAPP_URL);
+      btn.setAttribute('target', '_blank');
+      btn.setAttribute('rel', 'noopener noreferrer');
+    });
+
+    // Modal de ampliação das 3 páginas enviadas (5, 18 e 32)
+    const modalDetails = {
+      p5: {
+        title: 'Página 05 · Mapa do Sistema (L + A + C + F)',
+        html: `
+          <p class="mb-3">Uma tabela prática de 1 página para <strong>imprimir e deixar perto da mesa de fotos</strong>. Basta escolher 1 código de cada coluna:</p>
+          <ul class="space-y-1.5 bg-white p-3.5 rounded-xl border border-gold-border text-xs">
+            <li><strong>L1, L2 ou L3 (Luz):</strong> Lateral de janela (90°), Contraluz suave com voil ou Luz difusa na sombra.</li>
+            <li><strong>A1 a A4 (Ângulo):</strong> 45° olhar humano, Flat lay 90° de cima, Frente reta 0° ou Close de textura.</li>
+            <li><strong>C1 ou C2 (Cenário):</strong> Fundo neutro (cartolina/parede lisa) ou Texturizado (madeira/linho/tábua).</li>
+            <li><strong>F1 ou F2 (Formato):</strong> Vertical 4:5 (Feed/WhatsApp) ou Quadrado 1:1 (Catálogo/iFood).</li>
+          </ul>
+        `
+      },
+      p18: {
+        title: 'Página 18 · Os 3 Planos Essenciais',
+        html: `
+          <p class="mb-3">Em uma única sessão de 20 minutos, você fotografa na sequência exata antes de desmontar o cenário:</p>
+          <div class="space-y-2 bg-white p-3.5 rounded-xl border border-gold-border text-xs">
+            <p><strong>1. Aberto primeiro:</strong> mostra o produto no ambiente e cria clima (ideal para Stories).</p>
+            <p><strong>2. Médio em seguida:</strong> aproxima o celular deixando o produto como estrela (foto principal do catálogo).</p>
+            <p><strong>3. Fechado por último (A4):</strong> chega bem perto do detalhe e textura, sem usar zoom digital (ideal para carrossel).</p>
+          </div>
+        `
+      },
+      p32: {
+        title: 'Página 32 · Checklist Antes de Fotografar',
+        html: `
+          <p class="mb-3">Lista de conferência rápida de <strong>8 pontos obrigatórios</strong> para salvar nos favoritos do celular:</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 bg-white p-3.5 rounded-xl border border-gold-border text-xs">
+            <div>✓ Lente traseira limpa com pano seco</div>
+            <div>✓ Luzes artificiais totalmente apagadas</div>
+            <div>✓ Produto perto da luz natural (L1/L2/L3)</div>
+            <div>✓ Fundo limpo, sem fios nem tomadas</div>
+            <div>✓ Grade 3×3 ativada e lente 1x</div>
+            <div>✓ Foco travado sem estourar o branco</div>
+            <div>✓ 3 planos: aberto, médio e fechado</div>
+            <div>✓ Edição leve e recorte em F1 ou F2</div>
+          </div>
+        `
+      }
+    };
+
+    const pageModal = document.getElementById('pageModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalBody = document.getElementById('modalBody');
+
+    function openPageModal(key) {
+      const item = modalDetails[key];
+      if (!item) return;
+      modalTitle.textContent = item.title;
+      modalBody.innerHTML = item.html;
+      pageModal.classList.remove('hidden');
+      pageModal.classList.add('flex');
+    }
+
+    function closePageModal() {
+      pageModal.classList.add('hidden');
+      pageModal.classList.remove('flex');
+    }
+
+    pageModal.addEventListener('click', (e) => {
+      if (e.target === pageModal) closePageModal();
+    });
+  </script>
+</body>
+</html>
